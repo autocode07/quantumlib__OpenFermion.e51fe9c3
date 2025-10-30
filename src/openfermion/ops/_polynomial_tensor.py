@@ -247,7 +247,6 @@ class PolynomialTensor(object):
             if key == ():
                 return 0, 0
             else:
-                key_int = int(''.join(map(str, key)))
                 return len(key), key_int
 
         for key in sorted(self.n_body_tensors.keys(), key=sort_key):
